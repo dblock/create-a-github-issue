@@ -1,5 +1,6 @@
 ### 3.5.2 (Next)
 
+* [#312](https://github.com/dblock/create-a-github-issue/pull/312): Update dependencies - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 3.5.1 (2026/11/26)
