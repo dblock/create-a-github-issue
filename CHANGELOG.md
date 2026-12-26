@@ -1,6 +1,7 @@
 ### 3.5.2 (Next)
 
 * [#312](https://github.com/dblock/create-a-github-issue/pull/312): Update dependencies - [@dblock](https://github.com/dblock).
+* [#315](https://github.com/dblock/create-a-github-issue/pull/315): Upgrade npm-package-release to 0.8.0 and the reusable release workflow tag to `v0.8.0` - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 3.5.1 (2026/11/26)
