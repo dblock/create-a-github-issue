@@ -28,9 +28,9 @@ jobs:
           - { node: '26.x', coverage: true }
     steps:
       - name: Check Out Source
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Set Up Node
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.entry.node }}
           cache: npm
@@ -42,7 +42,7 @@ jobs:
         run: node --test tests/integration/workflow.test.mjs
       - name: Upload Coverage to Codecov
         if: matrix.entry.coverage
-        uses: codecov/codecov-action@v7
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
 
@@ -67,11 +67,11 @@ jobs:
       INTEGRATION_KEY: ${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - name: Check Out Source
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Set Up Node
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26.x
           cache: npm
