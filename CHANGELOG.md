@@ -2,6 +2,7 @@
 
 * [#312](https://github.com/dblock/create-a-github-issue/pull/312): Update dependencies - [@dblock](https://github.com/dblock).
 * [#315](https://github.com/dblock/create-a-github-issue/pull/315): Upgrade npm-package-release to 0.8.0 and the reusable release workflow tag to `v0.8.0` - [@dblock](https://github.com/dblock).
+* [#325](https://github.com/dblock/create-a-github-issue/pull/325): Pin GitHub Actions to commit SHAs, and have Dependabot update npm-package-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 3.5.1 (2026/11/26)

@@ -1,0 +1,20 @@
+version: 2
+
+# The release workflow and the npm-package-release package must be on the same
+# version, so they are updated together in one pull request.
+multi-ecosystem-groups:
+  dependencies:
+    schedule:
+      interval: "weekly"
+
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    patterns: ["*"]
+    multi-ecosystem-group: "dependencies"
+  - package-ecosystem: "npm"
+    directory: "/"
+    allow:
+      - dependency-name: "npm-package-release"
+    patterns: ["npm-package-release"]
+    multi-ecosystem-group: "dependencies"
